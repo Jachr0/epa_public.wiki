@@ -1,4 +1,5 @@
 ![Copper Gauntlet recipe](https://user-images.githubusercontent.com/24611251/180061034-ba53e082-3b69-4c28-a930-cfddf493cdb6.png)
+*crafted in the Heavy Workbench*
 
 The Copper Gauntlet is a new weapon, which utilizes thrown projectiles. Up to 16 items can be individually loaded into the Gauntlet by holding them in the offhand and pressing shift + right click. The items can then be discharged by simply right clicking. The Copper Gauntlet also does 4 melee damage and has 3 attack speed.
 
