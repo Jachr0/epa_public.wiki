@@ -1,4 +1,5 @@
 ![Runic Enchanter recipe](https://user-images.githubusercontent.com/24611251/180056942-856c2e2d-d4c8-44ae-a07e-72b5c9efad9d.png)
+*crafted in the [Heavy Workbench](https://github.com/Jachr0/epa_public/wiki/Heavy-Workbench)*
 
 The Runic Enchanter is a new gui block, that lets you migrate one enchantment from any item onto an empty book.
 
