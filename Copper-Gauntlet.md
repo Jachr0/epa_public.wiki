@@ -10,5 +10,13 @@ List of all the items that can be loaded into the Copper Gauntlet and how they'r
 - Eye of Ender - Swaps the thrower's and target's position
 - Fire Charge - Throws a small fireball that lights the target on fire
 - Lingering Potions - Are thrown much faster and further
+- Molotovs - Creates an explosion of fire, which sets all creatures in range on fire
 - Snowball - Slows down target
 - Splash Potions - Are thrown much faster and further
+
+Items from other datapacks supported by the Copper Gauntlet
+- **Potato Pack**
+- - Slime in a Bucket - Throws a baby slime, which can be thrown into a separate slime to feed it
+
+* **Tall Tales**
+* - Silver Stakes - Do +2 damage, but always break upon impact
