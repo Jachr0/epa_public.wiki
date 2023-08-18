@@ -29,3 +29,6 @@ This wiki provides all the needed information for the datapack. This site is cur
 **_Mobs_**
 - [Roly Bones](https://github.com/Jachr0/epa_public/wiki/Roly-Bones)
 - [Banshee](https://github.com/Jachr0/epa_public/wiki/Banshee)
+
+**_Conditions_**
+- [Hex Damage](https://github.com/Jachr0/epa_public/wiki/Hex-Damage)
