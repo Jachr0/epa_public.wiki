@@ -10,8 +10,8 @@
 
 ---
 
-The runic dagger is a sword-like weapon with a damage output comparable to a diamond sword, but really low durability. It is acquired by breaking the spell on the altar found in the catacombs.
+The runic dagger is a sword-like weapon with a damage output comparable to a diamond sword, but really low durability. It is acquired by breaking the spell on the altar found in the [catacombs](https://github.com/Jachr0/epa_public/wiki/Catacombs).
 
-When slaying an undead mob with the dagger their hexed soul is revealed, which can be used to imbue focusing tomes.
+When slaying an undead mob with the dagger their hexed soul is revealed, which can be used to imbue [focusing tomes](https://github.com/Jachr0/epa_public/wiki/Focusing-Tome).
 
 ![2023-08-18_15 30 55](https://github.com/Jachr0/epa_public/assets/24611251/33bd3a4b-7008-499a-9dac-e3a66034cfff)
