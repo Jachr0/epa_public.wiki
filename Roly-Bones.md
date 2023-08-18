@@ -10,4 +10,4 @@
 
 ---
 
-Roly bones is a common undead mob only found in the catacombs. In its resting state, it looks exactly like a normal skeleton skull. Once a player gets close (or the skull is broken) the mob springs to life and rolls at its targets tirelessly. 
+Roly bones is a common undead mob only found in the [catacombs](https://github.com/Jachr0/epa_public/wiki/Catacombs). In its resting state, it looks exactly like a normal skeleton skull. Once a player gets close (or the skull is broken) the mob springs to life and rolls at its targets tirelessly. 
