@@ -8,23 +8,23 @@ This wiki provides all the needed information for the datapack. This site is cur
 
 ### Pages:
 
-#### _Structures_
+**_Structures_**
 - Moyai
 - Graveyard
 - Catacombs
 
-#### _Weapons_
+**_Weapons_**
 - [Runic Dagger](https://github.com/Jachr0/epa_public/wiki/Runic-Dagger)
 
-#### _Items_
+**_Items_**
 - Explorer Map Scraps
 - Focusing Tome
 
-#### _Blocks_
+**_Blocks_**
 - Loot Pot
 - [Heavy Workbench](https://github.com/Jachr0/epa_public/wiki/Heavy-Workbench)
 - [Runic Enchanter](https://github.com/Jachr0/epa_public/wiki/Runic-Enchanter)
 
-#### _Mobs_
+**_Mobs_**
 - Roly Bones
 - Banshee
