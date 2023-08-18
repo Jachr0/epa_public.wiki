@@ -10,7 +10,7 @@ This wiki provides all the needed information for the datapack. This site is cur
 
 **_Structures_**
 - [Moyai](https://github.com/Jachr0/epa_public/wiki/Moyai)
-- Graveyard
+- [Graveyard](https://github.com/Jachr0/epa_public/wiki/Graveyard)
 - Catacombs
 
 **_Weapons_**
