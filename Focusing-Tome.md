@@ -12,3 +12,7 @@ To imbue a tome you have to right click a hexed soul (released by killing an und
 - **Zoglin:** Fire Protection, Knockback, Protection
 - **Zombie Villager:** Looting, Fortune, Luck of the Sea
 - **Zombified Piglin:** Fire Protection, Sharpness, Fire Aspect
+---
+Should you get an imbuement you don't want to use, you can put the tome in a grindstone to unimbue it.
+
+![image](https://github.com/Jachr0/epa_public/assets/24611251/918f5faf-1b30-4760-9532-1e34639b2a2c)
