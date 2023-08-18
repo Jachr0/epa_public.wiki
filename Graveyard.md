@@ -4,13 +4,13 @@ Graveyards are common structures found in temperate forests. They are useful for
 
 Loot in graveyards is found in loot pots, suspicious gravel, and the chest in the mausoleum.
 #### Notable loot:
-- iron nugget/ingot
-- gold nugget
+- iron
+- gold
 - explorer map scraps (dead)
 - bundle
 - iron pickaxe
 - compass
-- spectral arrow
-- explorer pottery sherd
-- mourner pottery sherd
-- skull pottery sherd
+- spectral arrows
+- explorer pottery sherds
+- mourner pottery sherds
+- skull pottery sherds
