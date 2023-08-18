@@ -18,7 +18,7 @@ This wiki provides all the needed information for the datapack. This site is cur
 
 **_Items_**
 - Explorer Map Scraps
-- New Explorer Maps
+- Explorer Maps
 - Focusing Tome
 
 **_Blocks_**
