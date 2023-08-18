@@ -9,10 +9,10 @@
 
 ---
 
-Banshees are difficult undead mobs found only in the catacombs. They are stationary but have the ability to teleport. They can also utilize 2 attacks:
+Banshees are difficult undead mobs found only in the [catacombs](https://github.com/Jachr0/epa_public/wiki/Catacombs). They are stationary but have the ability to teleport. They can also utilize 2 attacks:
 
 #### Hexed skulls
-- The banshee can summon hexed skulls in front of players. These skulls home in and deal 6 hex damage on impact.
+- The banshee can summon hexed skulls in front of players. These skulls home in and deal 6 [hex damage](https://github.com/Jachr0/epa_public/wiki/Hex-Damage) on impact.
 
 #### Cursed scream
 - When damaged, the banshee unleashes a scream that blinds all nearby players. This doesn't cause damage, but turns the encounter into a game of hide and seek.
