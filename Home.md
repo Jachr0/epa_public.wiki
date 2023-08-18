@@ -18,7 +18,7 @@ This wiki provides all the needed information for the datapack. This site is cur
 
 **_Items_**
 - [Explorer Map Scraps](https://github.com/Jachr0/epa_public/wiki/Explorer-Map-Scraps)
-- Explorer Maps
+- [Explorer Maps](https://github.com/Jachr0/epa_public/wiki/Explorer-Maps)
 - Focusing Tome
 
 **_Blocks_**
