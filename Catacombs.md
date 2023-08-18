@@ -2,7 +2,7 @@
 ---
 Catacombs are a large skeleton dungeon found rarely within oak and dark oak forests. They can be found easily through a dead explorer map, scraps of which are most commonly found in Graveyards.
 
-While raiding the catacombs you will face skeletons, roly bones, and banshees. Because of this at least iron-tier gear is recommended. Additionally, bundles, torches, and building blocks can come in handy.
+While raiding the catacombs you will face skeletons, roly bones, and banshees. Because of this at least iron-tier gear is recommended. Additionally, a shield, bundles, torches, and building blocks can come in handy.
 
 A lot of powerful loot can be found within the catacombs. You can find it in loot pots, chests, mob drops, and the runic dagger altar. The most important loot rooms are the 2 big treasure rooms (rooms with a double chest) and the altar room.
 #### Notable loot:
