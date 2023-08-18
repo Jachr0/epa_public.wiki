@@ -17,7 +17,7 @@ This wiki provides all the needed information for the datapack. This site is cur
 - [Runic Dagger](https://github.com/Jachr0/epa_public/wiki/Runic-Dagger)
 
 **_Items_**
-- Explorer Map Scraps
+- [Explorer Map Scraps](https://github.com/Jachr0/epa_public/wiki/Explorer-Map-Scraps)
 - Explorer Maps
 - Focusing Tome
 
