@@ -1,0 +1,6 @@
+![2023-08-18_14 54 11](https://github.com/Jachr0/epa_public/assets/24611251/f0f8f6e4-3ea8-4078-8a94-659a4cb77496)
+---
+Catacombs are a large skeleton dungeon found rarely within oak and dark oak forests. They can be found easily through a dead explorer map, scraps of which are most commonly found in Graveyards.
+
+While raiding the catacombs you will face skeletons, roly bones, and banshees. Because of this at least iron-tier gear is recommended. Additionally, bundles, torches, and building blocks can come in handy.
+
