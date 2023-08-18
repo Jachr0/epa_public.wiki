@@ -5,4 +5,4 @@ The datapack currently adds 1 new explorer map variant. (more will be added in t
 ---
 
 #### Maps and the structures they lead to:
-- dead explorer map -> [catacombs](https://github.com/Jachr0/epa_public/wiki/)
+- dead explorer map -> [catacombs](https://github.com/Jachr0/epa_public/wiki/Catacombs)
