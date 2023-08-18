@@ -19,13 +19,13 @@ This wiki provides all the needed information for the datapack. This site is cur
 **_Items_**
 - [Explorer Map Scraps](https://github.com/Jachr0/epa_public/wiki/Explorer-Map-Scraps)
 - [Explorer Maps](https://github.com/Jachr0/epa_public/wiki/Explorer-Maps)
-- Focusing Tome
+- [Focusing Tome](https://github.com/Jachr0/epa_public/wiki/Focusing-Tome)
 
 **_Blocks_**
-- Loot Pot
 - [Heavy Workbench](https://github.com/Jachr0/epa_public/wiki/Heavy-Workbench)
+- [Loot Pot](https://github.com/Jachr0/epa_public/wiki/Loot-Pot)
 - [Runic Enchanter](https://github.com/Jachr0/epa_public/wiki/Runic-Enchanter)
 
 **_Mobs_**
-- Roly Bones
-- Banshee
+- [Roly Bones](https://github.com/Jachr0/epa_public/wiki/Roly-Bones)
+- [Banshee](https://github.com/Jachr0/epa_public/wiki/Banshee)
