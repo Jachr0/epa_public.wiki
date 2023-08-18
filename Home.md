@@ -9,9 +9,22 @@ This wiki provides all the needed information for the datapack. This site is cur
 ### Pages:
 
 #### _Blocks_
+- Loot Pot
 - [Heavy Workbench](https://github.com/Jachr0/epa_public/wiki/Heavy-Workbench)
 - [Runic Enchanter](https://github.com/Jachr0/epa_public/wiki/Runic-Enchanter)
 
 #### _Weapons_
-- [Copper Gauntlet](https://github.com/Jachr0/epa_public/wiki/Copper-Gauntlet)
 - [Runic Dagger](https://github.com/Jachr0/epa_public/wiki/Runic-Dagger)
+
+#### _Structures_
+- Moyai
+- Graveyard
+- Catacombs
+
+#### _Items_
+- Explorer Map Scraps
+- Focusing Tome
+
+### _Mobs_
+- Roly Bones
+- Banshee
