@@ -6,3 +6,12 @@ While raiding the catacombs you will face skeletons, roly bones, and banshees. B
 
 A lot of powerful loot can be found within the catacombs. You can find it in loot pots, chests, mob drops, and the runic dagger altar.
 #### Notable loot:
+- iron
+- gold
+- emeralds
+- bottles o' enchanting
+- various splash potions
+- enchanted iron equipment
+- focusing tomes
+- enchanted books
+- mending books
