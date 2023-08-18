@@ -12,6 +12,6 @@ You can slot enchanted items into the enchanter, which will make them hover abov
 
 ---
 
-Imbued focusing tomes can also be put into the enchanter to focus specific enchantments. The imbuement has to match one of the enchantments on the item and focusing it also raises the experience cost. Importantly, it also lowers the level of the enchantment by 1.
+Imbued [focusing tomes](https://github.com/Jachr0/epa_public/wiki/Focusing-Tome) can also be put into the enchanter to focus specific enchantments. The imbuement has to match one of the enchantments on the item and focusing it also raises the experience cost. Importantly, it also lowers the level of the enchantment by 1.
 
 ![2023-08-18_17 15 17](https://github.com/Jachr0/epa_public/assets/24611251/289df702-c1e7-41fa-b276-60934dda4b0f)
