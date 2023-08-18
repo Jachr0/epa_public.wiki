@@ -13,6 +13,5 @@ A lot of powerful loot can be found within the catacombs. You can find it in loo
 - various splash potions
 - enchanted iron equipment
 - focusing tomes
-- enchanted books
-- mending books
+- enchanted books (including mending books)
 - runic dagger
